@@ -1,0 +1,12 @@
+<h2>Inicio</h2>
+<nav>
+  <a routerLink="/inicio">Inicio</a> |
+  <a routerLink="/acerca">Acerca</a> |
+  <a routerLink="/usuarios">Usuarios</a> |
+  <a routerLink="/admin">Admin</a>
+</nav>
+<p>Bienvenido a la página de inicio.</p>
+<button (click)="navegarConQuery()">Navegar con Query Params</button>
+@if (promo) {
+  <p>Promoción activa: {{ promo }}</p>
+}
